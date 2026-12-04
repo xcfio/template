@@ -185,8 +185,8 @@ importers:
         specifier: ^1.84.0
         version: 1.84.0(oxlint-tsgolint@7.0.2008)
       oxlint-plugin-eslint:
-        specifier: ^1.84.0
-        version: 1.84.0
+        specifier: ^1.96.0
+        version: 1.96.0
       oxlint-tsgolint:
         specifier: ^7.0.2008
         version: 7.0.2008
@@ -4396,8 +4396,8 @@ packages:
     resolution: {integrity: sha512-uFkGGr1KMWd6aWv9UAqooYrN78trw8MWWmoPvgWokfBEUq1+eiIQ+qfj3wokhy0fxtZWZk+0dHoS7/yRTJtd6w==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  oxlint-plugin-eslint@1.84.0:
-    resolution: {integrity: sha512-iK7MRZ56o8mA+YU9N6iJ1/r++LaCgNBuLD9V94D/b0zeuZmUAY5qc41TDBdo9x2NPRp4RuCIX4QYhIFPhJyc8g==}
+  oxlint-plugin-eslint@1.96.0:
+    resolution: {integrity: sha512-jonf/kI04NlzJdcV01WZmXlJG0kx4TkBDqOZbonv8hdf4J+ZrY9J19f4VcCqjnkvlbteuvZzNwwBL/Lx/3OOIg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxlint-tsgolint@7.0.2008:
@@ -8772,7 +8772,7 @@ snapshots:
       '@oxc-parser/binding-win32-ia32-msvc': 0.141.0
       '@oxc-parser/binding-win32-x64-msvc': 0.141.0
 
-  oxlint-plugin-eslint@1.84.0: {}
+  oxlint-plugin-eslint@1.96.0: {}
 
   oxlint-tsgolint@7.0.2008:
     optionalDependencies:
