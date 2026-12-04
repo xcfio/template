@@ -209,8 +209,8 @@ importers:
         specifier: ^11.4.3
         version: 11.4.3
       '@fastify/error':
-        specifier: ^4.2.0
-        version: 4.2.0
+        specifier: ^4.3.0
+        version: 4.3.0
       '@fastify/jwt':
         specifier: ^10.2.2
         version: 10.2.2
@@ -1107,8 +1107,8 @@ packages:
   '@fastify/cors@11.4.3':
     resolution: {integrity: sha512-6NNFNR1i9t1oG1WlQftwc2ugElFm4cG75ylYyGNiKKiyxlVGueneup9MQ9Nd3eI4lT6kVOJaxV1Jqa727/E4jg==}
 
-  '@fastify/error@4.2.0':
-    resolution: {integrity: sha512-RSo3sVDXfHskiBZKBPRgnQTtIqpi/7zhJOEmAxCiBcM7d0uwdGdxLlsCaLzGs8v8NnxIRlfG0N51p5yFaOentQ==}
+  '@fastify/error@4.3.0':
+    resolution: {integrity: sha512-mtIdc4R7HnUMOuUDQgnJkEF+Omr2p3JrSSJ44+RME/eAQ5TqdDy5MvXAjze/RyVHhJckuJKkXnMhKfPmFMKqyA==}
 
   '@fastify/fast-json-stringify-compiler@5.1.0':
     resolution: {integrity: sha512-PxcYtKLbQ8Z+yApiqjK8FwxIwvEj38k2OiLc17u8dkJSlmfi2wHHPaSnaoqBPQqtvF8YVsDgDpP2snDCfFrpfw==}
@@ -5973,7 +5973,7 @@ snapshots:
       fastify-plugin: 6.0.0
       toad-cache: 3.7.4
 
-  '@fastify/error@4.2.0': {}
+  '@fastify/error@4.3.0': {}
 
   '@fastify/fast-json-stringify-compiler@5.1.0':
     dependencies:
@@ -5983,7 +5983,7 @@ snapshots:
 
   '@fastify/jwt@10.2.2':
     dependencies:
-      '@fastify/error': 4.2.0
+      '@fastify/error': 4.3.0
       '@lukeed/ms': 2.0.2
       fast-jwt: 6.3.7
       fastify-plugin: 6.0.0
@@ -6016,7 +6016,7 @@ snapshots:
   '@fastify/static@10.1.4':
     dependencies:
       '@fastify/accept-negotiator': 2.1.0
-      '@fastify/error': 4.2.0
+      '@fastify/error': 4.3.0
       '@fastify/send': 4.1.1
       content-disposition: 3.0.0
       fastify-plugin: 6.0.0
@@ -7412,7 +7412,7 @@ snapshots:
 
   avvio@9.3.0:
     dependencies:
-      '@fastify/error': 4.2.0
+      '@fastify/error': 4.3.0
       fastq: 1.20.3
 
   b4a@1.9.0: {}
@@ -7947,7 +7947,7 @@ snapshots:
   fastify@5.12.8:
     dependencies:
       '@fastify/ajv-compiler': 4.0.6
-      '@fastify/error': 4.2.0
+      '@fastify/error': 4.3.0
       '@fastify/fast-json-stringify-compiler': 5.1.0
       '@fastify/proxy-addr': 5.1.1
       abstract-logging: 2.0.1
