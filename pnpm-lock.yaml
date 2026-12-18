@@ -376,8 +376,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1(@solidjs/web@2.0.3(solid-js@2.0.5))(solid-js@2.0.5)
       '@solidjs/start':
-        specifier: 2.2.4
-        version: 2.2.4(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.5))(solid-js@2.0.5))(crossws@0.4.12(srvx@1.0.5))(solid-js@2.0.5)(supports-color@10.2.2)(vite@8.3.8(@types/node@25.9.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 2.2.5
+        version: 2.2.5(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.5))(solid-js@2.0.5))(crossws@0.4.12(srvx@1.0.5))(solid-js@2.0.5)(supports-color@10.2.2)(vite@8.3.8(@types/node@25.9.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@solidjs/vite-plugin-nitro-2':
         specifier: ^0.1.0
         version: 0.1.0(drizzle-orm@0.45.4(postgres@3.4.9))(oxc-parser@0.141.0)(rolldown@1.2.9)(srvx@1.0.5)(supports-color@10.2.2)(vite@8.3.8(@types/node@25.9.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
@@ -2444,8 +2444,8 @@ packages:
     resolution: {integrity: sha512-oiqlo1pQYs6YjXqmdHv7Iw8K8LPUeez0JHrLCViZg7JfPGyF+0yTjPLoI9tsW6GIla6dPwFuVX+1ChSWpuGugQ==}
     engines: {node: '>=22.12.0'}
 
-  '@solidjs/start@2.2.4':
-    resolution: {integrity: sha512-uLsxXggDyDJ7wxweYDCShW1jznMtlROQPfPTowqog8Uf38Jt7FI7//dEY8/iht5lb49f8d0Pj4kp85n10LMlZQ==}
+  '@solidjs/start@2.2.5':
+    resolution: {integrity: sha512-mkodJlIMY/IluvliHA2j/N1jK3OoDwl/2XDo4UVYKpsAE4aRIEWdG1urhNL7TR7oThgHbnNSkpCcVibFkeMLWQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@solidjs/router': '>=0.16.0 <2.0.0-0'
@@ -6729,7 +6729,7 @@ snapshots:
 
   '@solidjs/signals@2.0.5': {}
 
-  '@solidjs/start@2.2.4(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.5))(solid-js@2.0.5))(crossws@0.4.12(srvx@1.0.5))(solid-js@2.0.5)(supports-color@10.2.2)(vite@8.3.8(@types/node@25.9.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
+  '@solidjs/start@2.2.5(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.5))(solid-js@2.0.5))(crossws@0.4.12(srvx@1.0.5))(solid-js@2.0.5)(supports-color@10.2.2)(vite@8.3.8(@types/node@25.9.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@babel/traverse': 7.29.8(supports-color@10.2.2)
