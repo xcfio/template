@@ -209,8 +209,8 @@ importers:
         specifier: ^11.4.3
         version: 11.4.3
       '@fastify/error':
-        specifier: ^4.3.0
-        version: 4.3.0
+        specifier: ^5.0.0
+        version: 5.0.0
       '@fastify/jwt':
         specifier: ^10.2.9
         version: 10.2.9
@@ -1109,6 +1109,9 @@ packages:
 
   '@fastify/error@4.3.0':
     resolution: {integrity: sha512-mtIdc4R7HnUMOuUDQgnJkEF+Omr2p3JrSSJ44+RME/eAQ5TqdDy5MvXAjze/RyVHhJckuJKkXnMhKfPmFMKqyA==}
+
+  '@fastify/error@5.0.0':
+    resolution: {integrity: sha512-f4/7r4hRbG3rh8a5psj+li3JqwNMRSz4DXpEFqCXGaftdoC8pKUB1lZrg7jfyLikf29fzln41udh9IiIWZ6V7Q==}
 
   '@fastify/fast-json-stringify-compiler@5.1.0':
     resolution: {integrity: sha512-PxcYtKLbQ8Z+yApiqjK8FwxIwvEj38k2OiLc17u8dkJSlmfi2wHHPaSnaoqBPQqtvF8YVsDgDpP2snDCfFrpfw==}
@@ -5789,6 +5792,8 @@ snapshots:
       toad-cache: 3.7.4
 
   '@fastify/error@4.3.0': {}
+
+  '@fastify/error@5.0.0': {}
 
   '@fastify/fast-json-stringify-compiler@5.1.0':
     dependencies:
