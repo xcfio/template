@@ -255,8 +255,8 @@ importers:
   backend/fastify-netlify:
     dependencies:
       '@netlify/functions':
-        specifier: ^7.0.0
-        version: 7.0.0
+        specifier: ^7.1.1
+        version: 7.1.1
       fastify:
         specifier: ^5.12.5
         version: 5.12.8
@@ -1355,20 +1355,20 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@netlify/cache@4.2.3':
-    resolution: {integrity: sha512-Eq7bvmzKSziajdxx5p33PgV/Kcj5ggSjagWthttjMBd/Uyn5exCuR6ZNhuRy9yG09rv3fo29K5O9DNQS9Vs/2A==}
+  '@netlify/cache@4.2.5':
+    resolution: {integrity: sha512-ArO1cjRaPe5yJCRc4jXI57EonTYjsTXJyAUzqAmH5zDQIN3veDN28qsIFwleHGXI1teyS5qa8gjPb3igUyOjHw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/functions@7.0.0':
-    resolution: {integrity: sha512-TcpE0urAcxrIhsgjav6nU/VN6cxrYDoCB/Etwi5HL9UDIQ3NTiaSRdsavxJn/N/CY+/dmqpPKQhFtTxB0S2y2g==}
+  '@netlify/functions@7.1.1':
+    resolution: {integrity: sha512-LCfz+px+NaCYsIwMVtiinWtLThPndVJfP92cp3smT+nEVr4tNnt+HfftUbZEa//ID2hDjZxwIkB9D1aROBMV+g==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/runtime-utils@3.1.0':
-    resolution: {integrity: sha512-mzlRsXQCo9a9Y4W/jiKvPrDOgmoVu+QIsQ2Lehi7hFJD7KlvEsCucJ2i1DOgN3LpYVbo8gyrxmGZFT2Jlf6SHA==}
+  '@netlify/runtime-utils@3.2.1':
+    resolution: {integrity: sha512-T1wWlCeWKm9BtOeEzX6NIo6E3k2EP6cDuJKSSW9fXtfVh9WRif7BDeSz5Ie521Y6VW7541uyXpULkZCuTGrKGQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/types@4.0.0':
-    resolution: {integrity: sha512-3bGJwWDkGCoPCO1n2o6cwVc9v6YDBXF+2u3VFyWjuWz3oayheeLvWCWjHcq+pURm3QoXwyv7crYO6veRbCPdQw==}
+  '@netlify/types@4.1.0':
+    resolution: {integrity: sha512-7ZEBvOy3HeOLXfEyFRv22+OZEWXH6AzPckPt6W9chKDKIchOlwgDwdWDbP+SwomRMa6tuu8b1y+mrKCf1C34/Q==}
     engines: {node: '>=22.12.0'}
 
   '@next/env@16.5.1':
@@ -6085,18 +6085,18 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@netlify/cache@4.2.3':
+  '@netlify/cache@4.2.5':
     dependencies:
-      '@netlify/runtime-utils': 3.1.0
+      '@netlify/runtime-utils': 3.2.1
 
-  '@netlify/functions@7.0.0':
+  '@netlify/functions@7.1.1':
     dependencies:
-      '@netlify/cache': 4.2.3
-      '@netlify/types': 4.0.0
+      '@netlify/cache': 4.2.5
+      '@netlify/types': 4.1.0
 
-  '@netlify/runtime-utils@3.1.0': {}
+  '@netlify/runtime-utils@3.2.1': {}
 
-  '@netlify/types@4.0.0': {}
+  '@netlify/types@4.1.0': {}
 
   '@next/env@16.5.1': {}
 
